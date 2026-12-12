@@ -1,8 +1,8 @@
 # GPT-6.3 Astra · Where does the queue back up?
 
-[![Astra](guia/assets/banner-en.jpg)](https://inematds.github.io/astra63-criatividade/guia/en/)
+[![Astra](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra63-criatividade/guia/en/)
 
-[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guide](https://inematds.github.io/astra63-criatividade/guia/en/) · [Build from scratch](PLAYBOOK.en.md) · [Open the kit in Portuguese](https://inematds.github.io/astra63-criatividade/kit/)
+[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guide](https://linnoff88-dev.github.io/arckhe-astra63-criatividade/guia/en/) · [Build from scratch](PLAYBOOK.en.md) · [Open the kit in Portuguese](https://linnoff88-dev.github.io/arckhe-astra63-criatividade/kit/)
 
 Each sphere represents a request. Try to predict how many will still be waiting after ten minutes.
 

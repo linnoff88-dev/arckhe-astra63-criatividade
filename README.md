@@ -1,8 +1,8 @@
 # GPT-6.3 Astra · Onde a fila trava?
 
-[![Astra](guia/assets/banner.jpg)](https://inematds.github.io/astra63-criatividade/guia/)
+[![Astra](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra63-criatividade/guia/)
 
-[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guia](https://inematds.github.io/astra63-criatividade/guia/) · [Construir do zero](PLAYBOOK.md) · [Abrir o kit em português](https://inematds.github.io/astra63-criatividade/kit/)
+[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guia](https://linnoff88-dev.github.io/arckhe-astra63-criatividade/guia/) · [Construir do zero](PLAYBOOK.md) · [Abrir o kit em português](https://linnoff88-dev.github.io/arckhe-astra63-criatividade/kit/)
 
 Uma esfera representa um pedido. Tente prever quantos ainda estarão esperando depois de dez minutos.
 

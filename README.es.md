@@ -1,8 +1,8 @@
 # GPT-6.3 Astra · ¿Dónde se atasca la cola?
 
-[![Astra](guia/assets/banner-es.jpg)](https://inematds.github.io/astra63-criatividade/guia/es/)
+[![Astra](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra63-criatividade/guia/es/)
 
-[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guía](https://inematds.github.io/astra63-criatividade/guia/es/) · [Construir desde cero](PLAYBOOK.es.md) · [Abrir el kit en portugués](https://inematds.github.io/astra63-criatividade/kit/)
+[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guía](https://linnoff88-dev.github.io/arckhe-astra63-criatividade/guia/es/) · [Construir desde cero](PLAYBOOK.es.md) · [Abrir el kit en portugués](https://linnoff88-dev.github.io/arckhe-astra63-criatividade/kit/)
 
 Cada esfera representa una solicitud. Intenta predecir cuántas seguirán esperando después de diez minutos.
 
